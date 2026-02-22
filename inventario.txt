@@ -1,0 +1,4 @@
+LJEF0001,Armario deluxe color beige,20,170.0
+LJEF0002,Repisa plegable colores surtidos,12,12.0
+LJEF0003,Bicicleta aro 24,20,150.0
+LJEF0004,Zapatera,20,10.0
